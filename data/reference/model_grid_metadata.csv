@@ -1,0 +1,8 @@
+station,file,SiteID,Site Timezone,Data Timezone,Longitude,Latitude
+DSM,data/raw/models/HRRR_MET_DSM.csv,1411788,-6,-6,-93.65393,41.53339
+FSD,data/raw/models/HRRR_MET_FSD.csv,1258306,-6,-6,-96.73248,43.584225
+SPI,data/raw/models/HRRR_MET_SPI.csv,1615042,-6,-6,-89.68033,39.845566
+CMI,data/raw/models/HRRR_MET_CMI.csv,1684856,-6,-6,-88.27338,40.04848
+BMI,data/raw/models/HRRR_MET_BMI.csv,1650773,-6,-6,-88.9039,40.48435
+PIA,data/raw/models/HRRR_MET_PIA.csv,1610161,-6,-6,-89.69302,40.664978
+AMW,data/raw/models/HRRR_MET_AMW.csv,1413048,-6,-6,-93.610596,41.99729
