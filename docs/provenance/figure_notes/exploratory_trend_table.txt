@@ -1,0 +1,20 @@
+Appendix: exploratory trend tests
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+非讲稿 / Numerical reference
+English: The table reports five separate linear trends from the 1996–2025 archive. Annual count uses 30 annual values; lifetime, track and start coordinates use the 96 event records. Slopes describe associations with year, not a climate-change attribution.
+中文：表中五项是1996—2025年档案的独立线性趋势。年计数使用30个年度值，持续时间、路径和起点坐标使用96条事件。斜率描述与年份的关系，不是气候变化归因。
+English: Annual count +0.46 events per decade, p=0.253: fitted increase, no detection at 0.05. Lifetime −0.60 hours per decade, p=0.145: fitted shortening, no detection. Track −52 km per decade, p=0.142: fitted shortening, no detection. These nonsignificant tests do not prove zero change.
+中文：年计数每十年+0.46次、p=0.253；持续时间−0.60小时、p=0.145；路径−52公里、p=0.142。方向分别是增加、缩短、缩短，但均未达到0.05。未检出不等于证明变化为零。
+English: Starting longitude −0.70 degrees per decade, p=0.131: more negative longitude means westward, but not detected. Starting latitude +0.99 degrees per decade, raw p=0.019: nominal northward signal before adjustment.
+中文：起始经度每十年−0.70度、p=0.131。美国经度为负，更负表示向西，但统计未检出。起始纬度每十年+0.99度、原始p=0.019，校正前有名义上的北移信号。
+English: Five tests raise the chance of a false positive. Bonferroni uses 0.05/5=0.01 for each raw p. Latitude's 0.019 exceeds 0.01; equivalently its adjusted p is about 0.096. None of the five tests passes this screen. Coordinates are event starts, not storm centroids or damaged areas.
+中文：同时检验五项增加误报机会，因此Bonferroni阈值是0.05除以5，即0.01。纬度原始0.019高于0.01，等价校正p约0.096；五项均未通过。坐标是事件起点，不是风暴中心或受灾面积。
+English: Each p is estimated with 10,000 random permutations, using seed 637 for reproducibility. The script compares the observed absolute slope with shuffled-year associations and applies the +1 correction. Temporal dependence and archive selection limit interpretation. Duration measures the whole storm lifetime; track length does not measure affected area.
+中文：每个p用10,000次随机置换估计，种子637使结果可重复。比较实测斜率绝对值与打乱年份关联后的斜率，采用加一校正。时间依赖与档案选择限制解释。持续时间指整个风暴寿命，路径长度不等于受灾面积。
+
+
+Sources
+Squitieri, B. J., A. R. Wade, and I. L. Jirak, 2026: On a Comprehensive Archive for Derechos across the Contiguous United States. Bull. Amer. Meteor. Soc., 107, E1506–E1535. doi:10.1175/BAMS-D-25-0002.1.
+Own analysis: analyze.py; numpy random generator seed 637; 10,000 permutations per test. AI assistance: OpenAI ChatGPT, accessed December 2026.

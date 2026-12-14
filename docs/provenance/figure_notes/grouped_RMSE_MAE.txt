@@ -1,0 +1,14 @@
+Across three events, the models exchange the lowest error
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: Follow each color across the three cases. HRRR RMSE is 1.41 at Sioux Falls, 3.59 at Des Moines and 5.96 at Springfield. ERA5 is 5.74, 3.50 and 1.12. Sioux Falls is the recovered-amplitude case; Des Moines exposes the onset miss; Springfield exposes excess later wind. The MAE panel shows why the single large Des Moines miss raises HRRR RMSE despite its smaller errors at four other sampled hours. Each event is currently shown at one station; next we compare several places within the same storm.
+中文：沿同一种颜色读三个案例：HRRR的RMSE依次1.41、3.59、5.96，ERA5依次5.74、3.50、1.12。Sioux Falls对应振幅恢复，Des Moines对应漏掉起始强风，Springfield对应后续小时风过强。右图说明Des Moines那次大误差如何抬高HRRR的RMSE，尽管它另四个小时误差更小。现在每场事件各一个地点，接下来再看同一场风暴经过不同地点时有什么差别。
+非讲稿 / Reading the figures
+RMSE: square root of mean squared model–observation errors. MAE: mean absolute errors. Units m/s; lower bars mean lower error. Each case has seven paired storm hours. Follow blue for ERA5 and orange for HRRR-MET. Case order groups the three diagnoses.
+中文：RMSE是误差平方平均后开方，MAE是绝对误差平均，单位米每秒，柱越低误差越小。每例7个配对风暴小时；蓝色追踪ERA5，橙色追踪HRRR。三个案例按失误表现排列。
+
+
+Sources
+analysis_v2/results.json; DSM_complete.json; SPI_results.json. IEM observations, ERA5, HRRR-MET.

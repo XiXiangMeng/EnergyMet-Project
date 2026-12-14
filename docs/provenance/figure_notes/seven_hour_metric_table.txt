@@ -1,0 +1,12 @@
+Appendix: numerical results for three storm windows
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: With Springfield included, we have three complete seven-hour event tests. HRRR-MET reduces Sioux Falls RMSE from 5.74 to 1.41, recovering much of the amplitude. Des Moines has nearly equal RMSE, but its largest HRRR miss occurs at the observed onset. Springfield gives the opposite result: ERA5 is lower in both RMSE, 1.12 versus 5.96, and MAE, 0.95 versus 3.87. Here the finer product generates too much hourly wind after the observed gust. These are three measured error patterns, not a proposed nationwide classification.
+中文：加入Springfield后，有三个完整的七小时事件检验。Sioux Falls的HRRR把RMSE从5.74降到1.41，恢复较多振幅；Des Moines的RMSE接近，但HRRR最大失误出现在观测强风起始时刻；Springfield则ERA5在RMSE和MAE都更低，分别1.12对5.96、0.95对3.87，细网格产品在实际阵风之后产生过强小时风。这是三种测量到的误差表现，不是全国天气类型分类。
+
+
+Sources
+analysis_v2/results.json; DSM_complete.json; SPI_results.json. All metrics from paired centered-hour observation summaries; gusts excluded.
+非讲稿：本表保留正文跨事件柱状图的精确数值，供问答核查，不在正式汇报中重复朗读。Reference table for the preceding cross-event charts; do not repeat in the timed script.

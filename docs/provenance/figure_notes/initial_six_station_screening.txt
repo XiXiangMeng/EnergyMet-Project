@@ -1,0 +1,14 @@
+Appendix: initial six-station screening record
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: This table accounts for all six stations actually checked. FSD and DSM supply 120 valid five-day summaries each. Ames loses the event in a 26-hour gap; Champaign has 111 valid hours but misses the passage. Springfield supplies 92 of 96 four-day hours and all seven storm hours, so we complete its model test. Decatur supplies 112 of 120 hours but fails the rule at seventeen UTC, so it remains a screening result. These decisions follow coverage, not which model wins.
+中文：这张表把实际检查的六站全部交代清楚。FSD和DSM各有五天120个有效小时。Ames的26小时缺口覆盖事件；Champaign虽有111小时，却漏掉经过时段。Springfield四天96小时中92个有效，风暴七小时均有效，因此完成模型检验。Decatur有112小时，但17UTC不满足规则，所以只作筛查。选择依据是覆盖，不是模型得分。
+非讲稿 / Coverage details
+FSD 3–7 July 2022 and DSM 8–12 August 2020: five days. CMI/DEC 27 June–1 July 2023: five days. SPI 27–30 June 2023: four days. All require ≥6 valid five-minute bins per centered hour. DSM uses the minute archive for primary summaries; SPI uses report-based primary summaries and the minute archive to check 18 UTC separately. Requests for MIW/CID/IND encountered rate limits and are not counted as completed screens.
+中文：分母不同因为覆盖天数不同，不能把92/96直接与112/120当作相同时间段比较。MIW/CID/IND请求遇到限流，未完成筛查，不计入这六站工作成果。
+
+
+Sources
+https://mesonet.agron.iastate.edu/request/download.phtml ; https://mesonet.agron.iastate.edu/request/asos/1min.phtml ; local screening files and coverage checks.

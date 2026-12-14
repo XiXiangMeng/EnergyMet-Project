@@ -1,0 +1,12 @@
+Time matching changes the RMSE ranking
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: This chart holds the 119 matched hours fixed. With exact-hour reports, ERA5 RMSE is 1.40 and HRRR-MET is 1.47 meters per second. With centered hourly summaries, ERA5 is 1.39 and HRRR-MET is 1.22. The exact report at 21 UTC is only 2.57, while stronger winds occur between reports. Thus exact reports favor ERA5 for this comparison, but averaging the available subhourly record favors HRRR-MET. The sampling rule changes the measured target.
+中文：这里固定119个相同小时。用整点报文，ERA5的RMSE为1.40，HRRR为1.47；改为中心小时汇总，ERA5为1.39，HRRR为1.22。21UTC整点报文只有2.57米每秒，但报文间出现了更强风。所以整点目标支持ERA5，利用小时内记录形成的平均目标支持HRRR。改变取样规则，也改变了被评价的观测目标。
+
+
+Sources
+Iowa Environmental Mesonet, 2026: ASOS/AWOS/METAR archive, CMI and FSD station observations. https://mesonet.agron.iastate.edu/request/download.phtml (accessed 9 December 2026).
+Own paired comparison. Both tests restrict to the same 119 hours. RMSE = sqrt(mean((model-observation)^2)). Centered summaries use 5-minute bins.

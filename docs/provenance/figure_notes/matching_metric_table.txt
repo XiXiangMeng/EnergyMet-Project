@@ -1,0 +1,22 @@
+Appendix: matching rules and numerical results
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+非讲稿 / Numerical reference
+English: n is the number of matched hourly model–observation pairs, not the number of raw reports. Bias is mean(model − observation): negative means underestimation. RMSE is the square root of mean squared error; lower is better and large misses receive extra weight. Units are m/s. Storm-window rows use seven hourly timestamps, not seven independent events.
+中文：n是模型与观测配对的小时数，不是原始报文条数，也不是事件数。Bias为模型减观测的平均，负数表示低估。RMSE为误差平方平均后开方，越小越好，对大误差惩罚较重，单位均为米每秒。风暴行的7指7个采样小时，不是7次事件。
+English: FSD five days = 3–7 July 2022, 120 hours. ERA5/HRRR biases are −0.33/−0.55; RMSEs are 1.68/1.22. HRRR has more negative average bias but smaller squared errors. A lower absolute mean bias does not guarantee lower RMSE.
+中文：FSD五天为2022年7月3—7日，120小时。ERA5/HRRR偏差为−0.33/−0.55，RMSE为1.68/1.22。HRRR平均低估更多，却有更小的平方误差；平均偏差接近零并不等于RMSE小。
+English: FSD storm = 5 July 19 UTC through 6 July 01 UTC inclusive, n=7. Biases −4.90/−1.12 and RMSEs 5.74/1.41 show that ERA5 misses much more of the surge amplitude.
+中文：FSD风暴窗口为7月5日19UTC至6日01UTC，包含两端7个整点。偏差−4.90/−1.12、RMSE 5.74/1.41，说明ERA5低估强风振幅更多。
+English: CMI five days = 27 June–1 July 2023, n=111 usable hours. Biases −0.31/+0.07, RMSEs 1.27/1.04. These evaluate available winds only. Missing critical storm winds prevent peak validation; the small HRRR bias is not evidence that the missing peak was forecast correctly.
+中文：CMI五天为2023年6月27日至7月1日，111个可用小时。偏差−0.31/+0.07、RMSE 1.27/1.04，只评价有数据的时段。关键风暴风速缺失，不能用HRRR小偏差证明峰值预报正确。
+English: The last two rows hold the same 119 FSD timestamps fixed. Exact reports give bias −0.18/−0.48 and RMSE 1.40/1.47; centered summaries give bias −0.25/−0.55 and RMSE 1.39/1.22. Only the observation target changes. This isolates sensitivity to matching, rather than to which hours were retained.
+中文：最后两行固定FSD相同119小时。整点偏差−0.18/−0.48、RMSE 1.40/1.47；中心小时偏差−0.25/−0.55、RMSE 1.39/1.22。只改变观测目标，避免把样本小时不同误认为匹配方法差异。
+English: Centered summaries use [t−30 min,t+30 min), average within five-minute bins, then equally average available bins, requiring at least six of twelve. No interpolation is used. Gusts are excluded. This still compares a station mean with an instantaneous grid field.
+中文：中心窗口是整点前30分钟至后30分钟，不含右端。先分5分钟箱，再对有效箱等权平均，12箱至少6箱。不插值，阵风不参与误差。站点平均与格点瞬时值的尺度差异仍保留。
+
+
+Sources
+Iowa Environmental Mesonet, 2026: ASOS/AWOS/METAR archive, CMI and FSD station observations. https://mesonet.agron.iastate.edu/request/download.phtml (accessed 9 December 2026).
+Source: analysis_v2/results.json and analyze.py. All UTC. Five-day windows: CMI June 27–July 1, 2023; FSD July 3–7, 2022.

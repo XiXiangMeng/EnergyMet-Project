@@ -1,0 +1,13 @@
+Champaign, June 2023: gaps limit peak tests
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: Champaign has 111 valid centered-hour comparisons in the five-day period. RMSE is 1.27 for ERA5 and 1.04 for HRRR-MET, so HRRR-MET has the lower error over the available hours. But sustained-wind data are missing around 19–23 UTC, including the crucial storm passage. The concrete result is a lower available-period error, not successful reproduction of the missing peak.
+中文：Champaign五天内有111个有效中心小时配对，ERA5的RMSE为1.27，HRRR为1.04。因此在可用小时上HRRR误差更低。但19—23UTC附近持续风缺测，包含关键风暴时段。具体结论只能是可用时段误差较低，不能说已成功再现缺失峰值。
+
+
+Sources
+Iowa Environmental Mesonet, 2026: ASOS/AWOS/METAR archive, CMI and FSD station observations. https://mesonet.agron.iastate.edu/request/download.phtml (accessed 9 December 2026).
+CMI source reports include /////KT, indicating missing wind fields. Do not interpret as calm.
+Models: Hersbach et al. (2020), Bodini et al. (2026).

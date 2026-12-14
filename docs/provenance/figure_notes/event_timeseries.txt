@@ -1,0 +1,17 @@
+Springfield: HRRR overstates the later hourly wind
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: Springfield adds the June 2023 event with seven valid storm hours. Here ERA5 has lower storm RMSE, 1.12 versus 5.96, and lower MAE, 0.95 versus 3.87 meters per second. At eighteen UTC, HRRR-MET gives 17.66 while the report-based hourly mean is 3.02. A separate minute archive has all sixty minutes in that centered hour and gives 3.52. Thus sparse reports alone do not explain the discrepancy. The observed severe gust occurred earlier; we evaluate mean winds and keep gusts separate.
+中文：Springfield补上2023年6月事件，风暴窗口七小时有效。ERA5的RMSE更低，1.12对5.96，MAE也更低，0.95对3.87米每秒。18UTC时HRRR为17.66，报文小时平均3.02；独立逐分钟档案在中心一小时60分钟全有效，平均3.52，因此差异不能只归因于报文稀疏。严重阵风出现在更早时刻；这里评价平均风，阵风单独保留。
+非讲稿 / Numerical details
+Four-day period 27–30 June 2023: 92/96 valid hourly pairs. ERA5/HRRR bias −0.257/−0.209, MAE 0.912/1.107, RMSE 1.276/1.998 m/s. Storm period 29 June 14–20 UTC inclusive: n=7, bias −0.227/+0.386, MAE 0.953/3.866, RMSE 1.119/5.959. Same five-minute-bin and centered-hour rule as earlier report-based comparisons.
+中文：四天窗口为2023年6月27—30日，96小时中92个有效。以上数据都是配对小时，单位米每秒。SPI的四天总误差不可当成其他站五天总误差的同一时间样本；七小时风暴窗口长度一致。
+Sensitivity, same timestamps: exact-hour storm RMSE ERA5/HRRR=2.58/8.10, n=5; centered observations on those five timestamps=1.10/6.69. ERA5 remains lower. Separate one-minute archive is incomplete over the four days (76 valid hour summaries), so it is used as a check, not silently substituted for the primary report-based record. The centered 18 UTC interval [17:30,18:30) has 60 valid minute winds.
+中文：整点敏感性仅5个共同风暴小时，RMSE为2.58/8.10，同样本中心小时为1.10/6.69，ERA5均更低。逐分钟档案四天覆盖不完整，因此只用来交叉核查，不悄悄替换主观测源。18UTC中心窗口17:30—18:30的60分钟全部有效。
+
+
+Sources
+https://mesonet.agron.iastate.edu/request/download.phtml ; https://mesonet.agron.iastate.edu/request/asos/1min.phtml ; https://www.weather.gov/ilx/june29_derecho
+HRRR grid 39.845566N,89.68033W; ERA5 39.75N,89.75W. HRRR fixed UTC−6 converted to UTC by +6h. Storm window fixed around the NWS 17:17 UTC airport report, before reading model scores. Source files: analyze_spi.py, SPI_results.json, SPI_complete_hourly.csv.

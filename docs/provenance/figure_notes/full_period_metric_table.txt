@@ -1,0 +1,11 @@
+Appendix: full-period errors for the first two cases
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+非讲稿 / Additional error table
+This preserves the full-period comparison for FSD and DSM. Each five-day row has n=120; each storm row n=7. ERA5/HRRR RMSE: FSD five days 1.68/1.22 and storm 5.74/1.41; DSM five days 1.49/1.51 and storm 3.50/3.59. ERA5/HRRR MAE: FSD five days 1.03/0.97 and storm 4.90/1.26; DSM five days 1.06/1.11 and storm 2.85/2.39. RMSE squares errors before averaging; MAE averages their absolute values. Units m/s.
+中文：保留前两个案例完整时段表，五天每行120小时，风暴每行7小时。表中从左到右是站点/窗口、配对数、两模型RMSE、两模型MAE。FSD的HRRR在四项误差均更低；DSM的ERA5在五天RMSE、五天MAE、风暴RMSE更低，而HRRR风暴MAE更低。原因见DSM个例页的16UTC误差分解。此表不含SPI，三场风暴比较见正文汇总表。
+
+
+Sources
+analysis_v2/results.json; DSM_complete.json; IEM, ERA5 and HRRR-MET.

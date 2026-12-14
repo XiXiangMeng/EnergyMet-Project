@@ -1,0 +1,13 @@
+Storm hours expose errors hidden by quiet weather
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: The Sioux Falls chart also shows why the evaluation window matters. ERA5's five-day RMSE is 1.68 but rises to 5.74 during the seven storm hours. HRRR-MET rises only from 1.22 to 1.41. Relative to ERA5, its storm RMSE is about seventy-six percent lower. A long period dominated by ordinary winds would conceal much of ERA5's event error; a dedicated storm window exposes it.
+中文：Sioux Falls这张图还说明评价时段的重要性。ERA5五天RMSE为1.68，七个风暴小时升到5.74；HRRR只从1.22升到1.41。相对ERA5，HRRR风暴RMSE降低约76%。普通风占多数的长时段会掩盖ERA5很大一部分事件误差，单独划风暴窗口就能显示出来。
+
+
+Sources
+Iowa Environmental Mesonet, 2026: ASOS/AWOS/METAR archive, CMI and FSD station observations. https://mesonet.agron.iastate.edu/request/download.phtml (accessed 9 December 2026).
+Reduction = 1 - HRRR RMSE / ERA5 RMSE, using 7 centered hourly summaries.
+Gallus, W. A., Jr., & Harrold, M. A. (2023). Weather and Forecasting, 38, 1429–1445. https://doi.org/10.1175/WAF-D-23-0019.1

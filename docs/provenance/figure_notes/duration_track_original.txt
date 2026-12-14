@@ -1,0 +1,12 @@
+Storm lifetime differs from local wind duration
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: Across the archive, the median lifetime is ten hours and the median track is 868 kilometers. The July 2022 system lasted sixteen hours and traveled 1,336 kilometers. These describe the moving storm as a whole. They do not mean sixteen hours of damaging winds at Sioux Falls. That is why we next compare the wind recorded at one location during the passage.
+中文：整个档案持续时间中位数10小时，路径中位数868公里。2022年7月这个系统持续16小时，移动1,336公里。这些描述整个移动风暴，不等于Sioux Falls连续16小时遭受破坏性风。所以下一步要看系统经过单一地点时，实际记录到了什么。
+
+
+Sources
+Squitieri, B. J., A. R. Wade, and I. L. Jirak, 2026: On a Comprehensive Archive for Derechos across the Contiguous United States. Bull. Amer. Meteor. Soc., 107, E1506–E1535. doi:10.1175/BAMS-D-25-0002.1.
+Own analysis of Table S1. Catalog durations are rounded to integer hours.

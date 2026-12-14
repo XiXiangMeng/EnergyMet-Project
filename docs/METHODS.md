@@ -1,14 +1,49 @@
-# Methods
+# 分析方法
 
-## Implemented preparation
-The event catalog is read without modifying the original CSV. Times are parsed in UTC. Annual counts use the event start year. Published duration and timestamp-derived duration are retained separately.
+## 1. 历史档案
 
-## Detailed reports
-Cleaning: **not yet complete**.
-The report file requires a compatible encoding such as cp1252. It contains missing values and damage-only records. Zero-valued speeds on damage-only records must not be treated as calm winds. Event assignment must check overlapping time windows and location; time alone may be ambiguous.
+事件表为 1996–2025 年 96 个确认为 Derecho 的事件。逐年统计事件数量、目录持续时间中位数和路径长度中位数。目录持续时间是整场风暴系统的寿命，不是某一个站点持续刮强风的时间。
 
-## Model and observation comparison
-Time alignment, spatial matching, wind-height consistency, gust versus mean wind, and validation metrics: **not yet complete**.
+详细风报告先清理 `Report Type` 两侧空格，只采用 `Measured`、有效 UTC 时间、1996–2025 年且速度大于零的记录。16,269 行中共有 3,667 条符合条件。Estimated 和 Damage 不进入实测阵风分位数；Damage 中的零不作为静风。速度由节乘以 0.514444444444 转为 m/s。
 
-## Trend assessment
-Coverage review, reporting changes, statistical tests, and uncertainty: **not yet complete**.
+年度图用各年有效实测报告的第 95 百分位数；十年汇总表用十年全部报告的合并分位数。两者不是同一统计量。三个十年的事件数量为 32、27、37。
+
+scripts/trends.py 先按 CMI、FSD 的顺序重算六小时区块自助法（原始整点样本，3,000 次），再执行 10,000 次置换趋势检验、种子 637、五项 Bonferroni 筛选，详见 results/tables/trends.csv、block_bootstrap.csv。原程序在趋势检验之前进行过区块 bootstrap，因此不要用重新初始化的随机数序列声称能逐位复制原 p 值。主要历史统计和散点相关系数均可由 scripts/analysis.py 重算。
+
+## 2. 观测、模型与时钟
+
+地面风观测来自 Iowa Environmental Mesonet 的 ASOS 下载。ERA5 取最近网格的 10 m u、v 分量并计算 sqrt(u²+v²)。HRRR-MET 取最近下载网格的 10 m 风速。
+
+所有比较采用 UTC。HRRR 文件首行的 Data Timezone 是固定偏移，例如 -6，因此文件时间加 6 小时转 UTC；不按夏令时另行转换。
+
+观测先将相同时间的记录取均值，再分为五分钟时间箱，每箱内取均值。对每个整点 t，取 [t−30 分钟,t+30 分钟) 中有效的五分钟箱，至少六箱才输出小时摘要。十二个箱等权，避免加密报告获得更大权重；不插值跨过缺测。DSM 主要使用一分钟观测，其余主比较使用常规报告。SPI 一分钟资料只做独立局部复核，不能把不完整的一分钟资料当作四天完整覆盖。
+
+小时摘要是一种统一采样的比较方法，不把它宣称为仪器原生一小时平均。单次报告风速、阵风和小时摘要分开，阵风不进入两个小时风速产品的 RMSE。
+
+## 3. 时间窗口
+
+| 比较 | UTC 时间 | 有效配对小时 |
+|---|---|---|
+| FSD 风暴 | 2022-07-05 19:00 至 2022-07-06 01:00，含端点 | 7 |
+| DSM 风暴 | 2020-08-10 13:00 至 19:00，含端点 | 7 |
+| SPI 风暴 | 2023-06-29 14:00 至 20:00，含端点 | 7 |
+| PIA/BMI/SPI 同事件比较 | 2023-06-29 16:00 至 20:00，含端点 | 各 5 |
+
+FSD、DSM 完整比较均 120 小时，SPI 完整时段 96 个候选小时中 92 个通过规则。CMI 可做 111 小时背景比较，但关键时段的持续风缺测，不作为完整峰值测试。AMW 在事件附近缺测 26 小时 03 分钟，保留缺测结果；DEC 的关键小时未通过覆盖规则，保留筛选结果。
+
+## 4. 指标与敏感性检查
+
+误差定义为模型风速减观测摘要。Bias 为平均误差，MAE 为绝对误差平均，RMSE 为平方误差平均后开方。三个值单位都是 m/s。每一组先对 ERA5、HRRR、观测共同有效的小时配对。
+
+比较精确整点报告与中心小时摘要时，只用两种观测定义都有效的相同小时；这样分数变化来自匹配方式而非样本变化。完整时段和风暴窗口分别报告，不用平静天气掩盖风暴误差。
+
+原始数据不因某个模型胜出而被筛选；筛选先看观测覆盖，再取网格和统一窗口。具体缺测及访问失败过程记录在 provenance 和 source_checks。
+
+## 5. 绘图与逐字稿
+
+时间序列仅以直线连接样本点，不用平滑曲线拟合，不用曲线插值生成额外峰值。寿命—路径关系仅显示散点。年度事件数可以为零，但无事件年份的阵风、寿命和路径统计为缺测，不能填零。
+
+中英文逐字稿与非讲稿分开。非讲稿中才包含动画点击、窗口核对和来源说明。最终 PPT 的地图仍保留三次点击、五个效果。
+
+## 论文假设检验
+scripts/storm_targets.py 在每场七小时内分别求产品和实测的算术均值、最大值，以及首次达到最大值的时间。各项误差均为产品减去实测；峰值允许不同步，正时差表示产品较晚。逐场比较绝对误差，再对三个绝对误差等权平均。峰值指最大小时样本，不是瞬时阵风。docs/forecast_request.csv 列出已获取并核对的 42 组预报时间。

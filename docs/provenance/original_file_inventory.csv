@@ -1,0 +1,8 @@
+original_filename,bytes,repository_storage
+abd9c25a1d7168c65b8f6b8804c48f8d.nc,55722,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+95606e482369eccb487b0ebe0608b7b4.nc,51836,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+710ab64a2ca6216269dff763ae479460.nc,55916,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+5b46d622638cbdc3714ad6e5f317561c.nc,97541,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+f0740f2841367a070fa3775796fbf265.nc,78813,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+710ab64a2ca6216269dff763ae479460(1).nc,55916,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled
+era5_download.nc,979283389,Actual used station wind values exported in data/raw/models/*model_points_UTC.csv; full NetCDF not bundled

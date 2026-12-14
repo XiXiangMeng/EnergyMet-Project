@@ -1,0 +1,11 @@
+Ames, August 2020: a 26-hour observation gap
+
+非讲稿 / Retained analysis
+Original figure and analysis retained for questions and the project archive. 原有图表与分析保留，用于问答和后续项目归档。
+Notes
+English: At Ames, the last valid wind is at 16:02 UTC on 10 August and the next is at 18:05 the following day: a gap of 26 hours and three minutes. The data cannot test the observed event peak or peak-time error. This was a real obstacle, not an empty result to hide. It led to the separate one-minute search at Des Moines in the same storm.
+中文：Ames最后一条有效风速在8月10日16:02UTC，下一条是次日18:05，间隔26小时3分钟。因此不能检验实际事件峰值或峰值误差。这是实实在在碰到的障碍，不应该隐藏。它促使我们在同一场风暴的Des Moines另查逐分钟档案。
+
+
+Sources
+AMW raw IEM observations: 2020-08-08 through 2020-08-12 UTC. Last valid wind before gap 2020-08-10 16:02, next 2020-08-11 18:05.
