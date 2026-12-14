@@ -34,7 +34,6 @@ def main():
     events.to_csv(target / "events.csv", index=False)
     annual.to_csv(target / "annual_event_counts.csv", index=False)
     print(f"Prepared {len(events)} events; catalog event years {events.year.min()}-{events.year.max()}.")
-    print("Trend inference and archive completeness review: not yet complete")
 
 if __name__ == "__main__":
     main()

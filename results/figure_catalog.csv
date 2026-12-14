@@ -1,0 +1,21 @@
+figure_id,relative_path,origin,presentation_use
+01_historical_changes,A_historical_changes/01_historical_changes.png,Existing Python figure; PNG and SVG,7
+02_same_event_station_observations,D_same_event_multiple_stations/02_same_event_station_observations.png,Existing Python figure; PNG and SVG,10
+03_same_event_model_error_heatmaps,D_same_event_multiple_stations/03_same_event_model_error_heatmaps.png,Existing Python figure; PNG and SVG,11
+04_each_model_across_events,E_cross_event_model_performance/04_each_model_across_events.png,Existing Python figure; PNG and SVG,12
+initial_six_station_screening,G_quality_and_sensitivity/initial_six_station_screening_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+matching_method,G_quality_and_sensitivity/matching_method_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+annual_count_chart,A_historical_changes/annual_count_chart_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+duration_track_original,C_storm_scale/duration_track_original_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+FSD_time_matching,G_quality_and_sensitivity/FSD_time_matching_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+event_timeseries_and_gaps,F_event_case_details/CMI_2023/event_timeseries_and_gaps_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+observation_gap,F_event_case_details/AMW_2020/observation_gap_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+event_timeseries,F_event_case_details/SPI_2023/event_timeseries_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+grouped_RMSE_MAE,E_cross_event_model_performance/grouped_RMSE_MAE_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+FSD_storm_vs_full_period,G_quality_and_sensitivity/FSD_storm_vs_full_period_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+seven_hour_metric_table,E_cross_event_model_performance/seven_hour_metric_table_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+full_period_metric_table,G_quality_and_sensitivity/full_period_metric_table_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+matching_metric_table,G_quality_and_sensitivity/matching_metric_table_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+exploratory_trend_table,A_historical_changes/exploratory_trend_table_retained.png,Retained chart/table panel; original numeric data in results/tables/source_checks,Detailed supporting result
+census_geographic_map,B_geographic_distribution/all_three_decades_and_analysis_stations.png,U.S. Census Bureau (2024) boundaries; EPSG:5070; 96 real event starts,8
+final_eight_station_screening,G_quality_and_sensitivity/final_eight_station_screening_retained.png,Original eight-station table retained when restoring photo divider,Detailed supporting result

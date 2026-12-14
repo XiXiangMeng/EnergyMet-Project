@@ -1,0 +1,104 @@
+{
+  "upload/abd9c25a1d7168c65b8f6b8804c48f8d.nc": {
+    "sizes": {
+      "valid_time": 72,
+      "latitude": 5,
+      "longitude": 5
+    },
+    "coords": {
+      "latitude": [
+        43.0,
+        44.0
+      ],
+      "longitude": [
+        -97.0,
+        -96.0
+      ]
+    }
+  },
+  "upload/95606e482369eccb487b0ebe0608b7b4.nc": {
+    "sizes": {
+      "valid_time": 48,
+      "latitude": 5,
+      "longitude": 5
+    },
+    "coords": {
+      "latitude": [
+        43.0,
+        44.0
+      ],
+      "longitude": [
+        -97.0,
+        -96.0
+      ]
+    }
+  },
+  "upload/710ab64a2ca6216269dff763ae479460.nc": {
+    "sizes": {
+      "valid_time": 72,
+      "latitude": 5,
+      "longitude": 5
+    },
+    "coords": {
+      "latitude": [
+        40.0,
+        41.0
+      ],
+      "longitude": [
+        -89.0,
+        -88.0
+      ]
+    }
+  },
+  "upload/5b46d622638cbdc3714ad6e5f317561c.nc": {
+    "sizes": {
+      "valid_time": 240,
+      "latitude": 5,
+      "longitude": 5
+    },
+    "coords": {
+      "latitude": [
+        40.0,
+        41.0
+      ],
+      "longitude": [
+        -89.0,
+        -88.0
+      ]
+    }
+  },
+  "upload/710ab64a2ca6216269dff763ae479460(1).nc": {
+    "sizes": {
+      "valid_time": 72,
+      "latitude": 5,
+      "longitude": 5
+    },
+    "coords": {
+      "latitude": [
+        40.0,
+        41.0
+      ],
+      "longitude": [
+        -89.0,
+        -88.0
+      ]
+    }
+  },
+  "data/era5_download.nc": {
+    "sizes": {
+      "valid_time": 120,
+      "latitude": 721,
+      "longitude": 1440
+    },
+    "coords": {
+      "latitude": [
+        -90.0,
+        90.0
+      ],
+      "longitude": [
+        0.0,
+        359.75
+      ]
+    }
+  }
+}

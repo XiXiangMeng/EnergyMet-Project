@@ -1,0 +1,44 @@
+Date and Time (UTC),State,County,Latitude (Degrees),Longitude (Degrees),Speed (Knots),Report Type,Fatalities,Injuries,Property Damage ($),Crop Damage ($),Event Narrative,distance_km,site
+2022/07/05 20:53,SOUTH DAKOTA,MINNEHAHA,43.53,-96.96,78.0,Estimated,0.0,0,,,"Thunderstorm wind gusts, estimated at a peak from 80 to 90 mph, caused significant tree damage. A dock in Wall Lake was also flipped on its side.",17.43143744645554,FSD
+2022/07/05 21:15,SOUTH DAKOTA,MINNEHAHA,43.58,-96.75,70.0,Measured,0.0,0,,,"An extended period of thunderstorm wind gusts of 58 mph or greater was measured by Automated Surface Observing System site KFSD 3 miles north-northwest of Sioux Falls. A peak wind gust of 80 mph occurred at 1532CST. In addition, numerous trees and large branches were reported down across the city of Sioux Falls.",0.4504618205338835,FSD
+2022/07/05 21:25,SOUTH DAKOTA,MINNEHAHA,43.77,-96.89,54.0,Measured,0.0,0,,,An extended period of occasional thunderstorm wind gusts of 58 mph or greater was measured by South Dakota State University mesonet site CTNS2 2 miles east-southeast of Colton. A peak wind gust of 62 mph occurred at 1525CST.,24.111781800769645,FSD
+2022/07/05 21:25,SOUTH DAKOTA,MINNEHAHA,43.58,-96.6,61.0,Estimated,0.0,0,,,Several large tree branches were downed by thunderstorm winds in Brandon.,12.377750945500878,FSD
+2022/07/05 21:25,SOUTH DAKOTA,MINNEHAHA,43.67,-96.65,61.0,Estimated,0.0,0,,$0.00,A semi truck trailer was tipped over by thunderstorm wind gusts.,13.293188778728146,FSD
+2022/07/05 21:33,SOUTH DAKOTA,MINNEHAHA,43.53,-96.76,65.0,Estimated,0.0,0,,,A large tree was uprooted by thunderstorm wind gusts.,5.240483324709387,FSD
+2022/07/05 21:34,SOUTH DAKOTA,MINNEHAHA,43.54,-96.74,65.0,Estimated,0.0,0,,,A large tree fell on and crushed a pickup truck.,4.24692071877796,FSD
+2020/08/10 15:47,IOWA,POLK,41.56,-93.78,61.0,Estimated,0.0,0,,,A trained spotter reported 70 mph gusts at Mills Civic Parkway and Interstate 35.,10.156843423147077,DSM
+2020/08/10 15:55,IOWA,MADISON,41.45,-93.84,65.0,Estimated,0.0,0,,,A trained spotter reported a 75 mph wind gust.,17.452236734501223,DSM
+2020/08/10 15:59,IOWA,POLK,41.63,-93.71,61.0,Estimated,0.0,0,,,Public report of tree damage at 75th and Diamond in Urbandale.,11.36799702479856,DSM
+2020/08/10 16:00,IOWA,POLK,41.55,-93.66,70.0,Estimated,0.0,0,,,A trained spotter reported 80 mph wind gusts with several large tree limbs down and tree trunks snapped. Roads were blocked.,1.7965530791184294,DSM
+2020/08/10 16:03,IOWA,WARREN,41.48,-93.76,56.0,Estimated,0.0,0,,,Trained spotter reported several large trees down throughout the town of Cumming. Time estimated by radar.,10.064640645886673,DSM
+2020/08/10 16:03,IOWA,WARREN,41.36,-93.56,50.0,Measured,0.0,0,,,Public report of 60 mph wind gust.,21.166993118788053,DSM
+2020/08/10 16:04,IOWA,POLK,41.53,-93.67,65.0,Measured,0.0,0,,,Des Moines Airport ASOS reported a wind gust of 65 knots.,0.7330321276476094,DSM
+2020/08/10 16:05,IOWA,POLK,41.62,-93.72,61.0,Estimated,0.0,0,,,Public report via social media of roof damage to Buccaneer Arena at 72nd and Hickman Rd. Time estimated.,10.67363629846965,DSM
+2020/08/10 16:05,IOWA,POLK,41.64,-93.63,61.0,Estimated,0.0,0,,,Trained spotter reported twelve to eight inch diameter trees down.,12.10198080210822,DSM
+2020/08/10 16:06,IOWA,POLK,41.61,-93.75,61.0,Estimated,0.0,0,,,NWS employee reported 70 mph wind gusts and lots of small branches down.,11.126312409228692,DSM
+2020/08/10 16:10,IOWA,POLK,41.65,-93.48,56.0,Estimated,0.0,0,,,A trained spotter reported branches down.,19.949414104706342,DSM
+2020/08/10 16:10,IOWA,POLK,41.68,-93.75,61.0,Estimated,0.0,0,,,An NWS employee reported and uprooted tree in northwest Johnston. Time estimated.,17.77299633873436,DSM
+2020/08/10 16:10,IOWA,POLK,41.74,-93.64,70.0,Estimated,0.0,0,,,A trained spotter reported six inch and larger tree limbs down with power outages. Severe winds lasted 30 minutes.,22.98576316288883,DSM
+2020/08/10 16:12,IOWA,POLK,41.64,-93.74,61.0,Estimated,0.0,0,,,WOI TV relayed a report of trees down and damage to roofs.,13.414017344244348,DSM
+2020/08/10 16:13,IOWA,POLK,41.62,-93.72,61.0,Estimated,0.0,0,,,WHO TV relayed a report that part of the Buccaneers Arena roof was blown off.,10.67363629846965,DSM
+2020/08/10 16:14,IOWA,POLK,41.6,-93.64,56.0,Estimated,0.0,0,,,A trained spotter reported large tree branches down.,7.584211558420954,DSM
+2020/08/10 16:15,IOWA,POLK,41.68,-93.57,68.0,Measured,0.0,0,,,AWOS measured a 68 knot wind gust.,17.98179755690193,DSM
+2020/08/10 16:16,IOWA,POLK,41.63,-93.79,61.0,Estimated,0.0,0,,,Public report of a fence blown down at 128th and Douglas.,15.017652413349706,DSM
+2020/08/10 16:16,IOWA,WARREN,41.5,-93.49,56.0,Estimated,0.0,0,,,Public report via social media of lots of tree damage in Carlisle.,14.891567446477472,DSM
+2020/08/10 16:19,IOWA,POLK,41.56,-93.7,61.0,Estimated,0.0,0,,,Trained spotter reported a large tree down.,4.223658122050899,DSM
+2020/08/10 16:26,IOWA,POLK,41.74,-93.64,70.0,Estimated,0.0,0,,,"Public report of mailboxes, trees, and limbs of undetermined size down.",22.98576316288883,DSM
+2020/08/10 16:30,IOWA,POLK,41.69,-93.59,67.0,Measured,0.0,0,,,Public report of a 77 mph peak wind gust from a Davis home weather station. Tree branches two to three inches in diameter broke and a 4 inch tree broke off at the ground.,18.37742094736235,DSM
+2020/08/10 16:39,IOWA,POLK,41.69,-93.79,65.0,Estimated,0.0,0,,,Amateur radio report of multiple tree limbs down with the largest eight inches in diameter. Time estimated.,20.30700496511862,DSM
+2023/06/29 17:02,ILLINOIS,SANGAMON,39.77,-89.61,70.0,Estimated,0.0,0,$0.00,$0.00,Eight to ten power poles were snapped along Dirksen Parkway.,10.432745588065776,SPI
+2023/06/29 17:05,ILLINOIS,SANGAMON,39.89,-89.82,61.0,Estimated,0.0,0,$0.00,$0.00,A tree was blown over and several 5 to 8-inch diameter tree branches were knocked down near Salisbury.,12.660687557516713,SPI
+2023/06/29 17:15,ILLINOIS,SANGAMON,39.68,-89.71,61.0,Estimated,0.0,0,$0.00,$0.00,A large tree was blown down and blocked a subdivision road.,18.449185343533202,SPI
+2023/06/29 17:15,ILLINOIS,SANGAMON,39.76,-89.61,70.0,Estimated,0.0,0,$0.00,$0.00,At least 15 power poles were blown down.,11.338284013320033,SPI
+2023/06/29 17:15,ILLINOIS,SANGAMON,39.74,-89.68,61.0,Estimated,0.0,0,$0.00,$0.00,A one-foot diameter tree was snapped just north of I-72.,11.64687628864323,SPI
+2023/06/29 17:17,ILLINOIS,SANGAMON,39.84,-89.68,53.0,Measured,0.0,0,$0.00,$0.00,SPI ASOS measurement.,0.6196739612089737,SPI
+2023/06/29 17:19,ILLINOIS,SANGAMON,39.74,-89.63,61.0,Estimated,0.0,0,$0.00,$0.00,Two trees were blown over southeast of Southern View.,12.519826843802761,SPI
+2023/06/29 17:20,ILLINOIS,SANGAMON,39.8,-89.65,61.0,Estimated,0.0,0,$0.00,$0.00,A large tree was blown down and destroyed a chain link fence.,5.752100913201511,SPI
+2023/06/29 17:20,ILLINOIS,SANGAMON,39.75,-89.53,61.0,Estimated,0.0,0,$0.00,$0.00,Several large tree branches were blown down.,16.84505010571577,SPI
+2023/06/29 17:20,ILLINOIS,SANGAMON,39.8,-89.65,61.0,Estimated,0.0,0,$0.00,$0.00,"A trash dumpster was blown into a window, causing it to shatter.",5.752100913201511,SPI
+2023/06/29 17:20,ILLINOIS,SANGAMON,39.8,-89.66,61.0,Estimated,0.0,0,$0.00,$0.00,Several large tree limbs were blown down at the intersection of West Edwards Street and South Spring Street in Springfield.,5.373181102176146,SPI
+2023/06/29 17:24,ILLINOIS,SANGAMON,39.88,-89.54,61.0,Estimated,0.0,0,$0.00,$0.00,Numerous tree branches were blown down.,12.89407999770196,SPI
+2023/06/29 17:25,ILLINOIS,SANGAMON,39.86,-89.46,70.0,Estimated,0.0,0,$0.00,$0.00,There was extensive tree damage in Dawson with numerous roads blocked by debris.,19.188598168337315,SPI

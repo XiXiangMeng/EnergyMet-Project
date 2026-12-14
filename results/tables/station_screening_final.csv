@@ -1,0 +1,9 @@
+station,event,role,coverage_decision
+FSD,2022-07-05,complete local test,120 valid primary hours; 7 storm hours
+DSM,2020-08-10,complete local test,Minute archive restores coverage; 120/120 hours
+SPI,2023-06-29,complete local test,92/96 primary hours; 7 storm and 5 common spatial hours
+PIA,2023-06-29,complete local test,96/96 hours; common 16-20 UTC
+BMI,2023-06-29,complete local test,92/96 hours; 15 UTC fails rule; common 16-20 UTC
+CMI,2023-06-29,background comparison,111/120 centered hours; critical passage incomplete
+AMW,2020-08-10,quality check and legacy background comparison,26 h 03 min event gap
+DEC,2023-06-29,coverage check,112/120 hours; critical 17 UTC fails rule

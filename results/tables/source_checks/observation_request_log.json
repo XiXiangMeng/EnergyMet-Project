@@ -1,0 +1,28 @@
+[
+  {
+    "station": "DSM",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DSM&data=sknt&data=gust&year1=2020&month1=08&day1=08&year2=2020&month2=08&day2=13&tz=Etc%2FUTC&format=onlycomma&latlon=yes&elev=no&missing=M&trace=T&direct=no&report_type=1&report_type=2&report_type=3&report_type=4",
+    "bytes": 63154
+  },
+  {
+    "station": "MIW",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "station": "CID",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "station": "SPI",
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SPI&data=sknt&data=gust&year1=2023&month1=06&day1=27&year2=2023&month2=07&day2=02&tz=Etc%2FUTC&format=onlycomma&latlon=yes&elev=no&missing=M&trace=T&direct=no&report_type=1&report_type=2&report_type=3&report_type=4",
+    "bytes": 67122
+  },
+  {
+    "station": "DEC",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "station": "IND",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]
